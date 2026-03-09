@@ -1,0 +1,135 @@
+openapi: 3.0.3
+info:
+  title: Retail and Pharmacy Management API
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000/api/v1
+paths:
+  /auth/login:
+    post:
+      summary: Login
+  /workspaces:
+    get:
+      summary: List user workspaces
+      security:
+        - bearerAuth: []
+  /workspaces/{workspace}/switch:
+    post:
+      summary: Switch active workspace
+      security:
+        - bearerAuth: []
+  /dashboard:
+    get:
+      summary: Workspace dashboard metrics
+      security:
+        - bearerAuth: []
+  /products:
+    get:
+      summary: List products
+      security:
+        - bearerAuth: []
+    post:
+      summary: Create product
+      security:
+        - bearerAuth: []
+  /inventory/stocks:
+    get:
+      summary: List stock by branch
+      security:
+        - bearerAuth: []
+  /inventory/adjustments:
+    post:
+      summary: Stock adjustment
+      security:
+        - bearerAuth: []
+  /sales:
+    get:
+      summary: List sales
+      security:
+        - bearerAuth: []
+    post:
+      summary: POS checkout sale
+      security:
+        - bearerAuth: []
+  /reports/sales-trend:
+    get:
+      summary: Sales trend analytics
+      security:
+        - bearerAuth: []
+  /reports/sales-trend/export/csv:
+    get:
+      summary: Export sales trend CSV
+      security:
+        - bearerAuth: []
+  /reports/sales-trend/export/pdf:
+    get:
+      summary: Export sales trend PDF
+      security:
+        - bearerAuth: []
+  /suppliers:
+    get:
+      summary: List suppliers
+      security:
+        - bearerAuth: []
+    post:
+      summary: Create supplier
+      security:
+        - bearerAuth: []
+  /purchases:
+    get:
+      summary: List purchases
+      security:
+        - bearerAuth: []
+    post:
+      summary: Receive purchase
+      security:
+        - bearerAuth: []
+  /personnel/employees:
+    get:
+      summary: List employees
+      security:
+        - bearerAuth: []
+    post:
+      summary: Create employee
+      security:
+        - bearerAuth: []
+  /personnel/shifts:
+    get:
+      summary: List shifts
+      security:
+        - bearerAuth: []
+    post:
+      summary: Create shift
+      security:
+        - bearerAuth: []
+  /personnel/attendances:
+    get:
+      summary: List attendance
+      security:
+        - bearerAuth: []
+    post:
+      summary: Record attendance
+      security:
+        - bearerAuth: []
+  /personnel/performance:
+    get:
+      summary: List performance metrics
+      security:
+        - bearerAuth: []
+  /notifications:
+    get:
+      summary: Notification center
+      security:
+        - bearerAuth: []
+  /audit-logs:
+    get:
+      summary: Audit logs
+      security:
+        - bearerAuth: []
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: Token
+

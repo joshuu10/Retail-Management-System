@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Retail and Pharmacy Management",
+    "slug": "retail-pharmacy-management",
+    "scheme": "retailpharmacy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "android": {
+      "package": "com.retailpharmacy.management",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-barcode-scanner"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
+
+
